@@ -9,6 +9,7 @@ public class Netflix {
 	private double subscription;
 	private int screenLimit;
 	
+	
 	public Netflix() {
 		
 		// TODO Auto-generated constructor stub
@@ -65,7 +66,7 @@ public class Netflix {
 		
 		for(int i=0;i<arr.length;i++) {
 			for(int j=i+1;j<arr.length;j++) {
-			      if (arr[i].getSubscription()>arr[j].getSubscription()) {
+			      if (arr[i].getSubscription()<arr[j].getSubscription()) {
 			    	  Netflix netflix=arr[i];
 			    	  arr[i]=arr[j];
 			    	  arr[j]=netflix;
